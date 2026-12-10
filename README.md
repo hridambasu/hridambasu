@@ -53,6 +53,7 @@ I'm always open to interesting opportunities in **AI, Cryptography, Blockchain E
 - **Zero-Knowledge & Cryptography:** Halo2, Noir, Mina zkApps, StarkNet, Cairo, ZoKrates, Circom, Snarky
 
 - :right_anger_bubble: Selected Open Sourced Projects:
+  - [Modular TypeScript framework for AI agents](https://github.com/hridambasu/zenith)
   - [AI-native Privacy-preserving visa application](https://github.com/hridambasu/vishnai)
   - [Zero-knowledge Sybil resistance in Circom](https://github.com/hridambasu/syb-circuits)
   - [2-party Blind ECDSA Signatures with Garbled Circuits in OblivC](https://github.com/hridambasu/Blind-Signatures)  
